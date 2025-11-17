@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "solution to a test task from ptmk"
+version = "0.0.1"
+description = ""
+authors = ["Sladkiy-bubalex <shadow.ru_93@mail.ru>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.13,<4.0"
+mimesis = "^18.0.0"
+sqlalchemy = "^2.0.44"
+dotenv = "^0.9.9"
+psycopg2-binary = "^2.9.11"
+psycopg2 = "^2.9.11"
+pytest = "^9.0.1"
+pytest-mock = "^3.15.1"
+pytest-cov = "^7.0.0"
+flake8 = "^7.3.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
